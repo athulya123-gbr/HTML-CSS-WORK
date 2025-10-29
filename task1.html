@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+    <style>
+        body {
+            background-color: #0c0c0c;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .intro-section {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 80%;
+            max-width: 1100px;
+            margin: 100px auto;
+            flex-wrap: wrap;
+        }
+
+        .intro-text h3 {
+            color: #ff3c3c;
+            font-weight: 500;
+        }
+
+        .intro-text h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-top: 10px;
+        }
+
+        .intro-text p {
+            margin-top: 15px;
+            color: #ccc;
+            line-height: 1.6;
+            max-width: 500px;
+        }
+
+        .intro-text .btn {
+            margin-top: 20px;
+            background-color: #ff3c3c;
+            color: white;
+            font-weight: 600;
+            border-radius: 30px;
+            padding: 10px 25px;
+            border: none;
+        }
+
+        .intro-text .btn:hover {
+            background-color: #e62e2e;
+        }
+
+        .intro-image img {
+            border-radius: 10px;
+            max-width: 350px;
+            filter: grayscale(100%) contrast(1.2);
+        }
+
+        /* ## ABOUT SECTION ## */
+
+        .about-section {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 80%;
+            max-width: 1100px;
+            margin: 100px auto;
+            flex-wrap: wrap;
+        }
+
+        .about-image img {
+            border-radius: 10px;
+            max-width: 350px;
+            filter: grayscale(100%) contrast(1.2);
+        }
+
+        .about-text {
+            max-width: 600px;
+        }
+
+        .about-text h4 {
+            color: #ff3c3c;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .about-text h2 {
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            color: #ccc;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .about-text .btn {
+            background-color: #ff3c3c;
+            color: white;
+            font-weight: 600;
+            border-radius: 30px;
+            padding: 10px 25px;
+            border: none;
+        }
+
+        .about-text .btn:hover {
+            background-color: #e62e2e;
+        }
+
+        /* ===== RECENT WORK SECTION ===== */
+        .projects-section {
+            width: 80%;
+            max-width: 1100px;
+            margin: 100px auto;
+            text-align: center;
+        }
+
+        .projects-section h4 {
+            color: #ff3c3c;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .projects-section h2 {
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .project-card {
+            background-color: #1a1a1a;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: 0.3s ease;
+            text-align: left;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 20px rgba(255, 60, 60, 0.3);
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .project-card .card-body {
+            padding: 20px;
+        }
+
+        .project-card h5 {
+            font-weight: 600;
+            margin-bottom: 30px;
+        }
+
+        .project-card p {
+            color: #bbb;
+            font-size: 0.95rem;
+        }
+
+        .project-card a {
+            text-decoration: none;
+            color: #ff3c3c;
+            font-weight: 600;
+        }
+
+        /* ===== CONTACT SECTION ===== */
+        .contact-section input,
+        .contact-section textarea {
+            background-color: #1a1a1a;
+            border: none;
+            color: white;
+        }
+
+        .contact-section input:focus,
+        .contact-section textarea:focus {
+            outline: none;
+            box-shadow: 0 0 5px #ff3c3c;
+        }
+    </style>
+
+</html>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#" style="color: white;"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home" style="color: white;">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about" style="color: white;">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#project" style="color: white;">Project</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="#contact" tabindex="-1" aria-disabled="true"
+                            style="color: white;">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="intro-section" id="home">
+        <div class="intro-text">
+            <h3>Hello, My Name Is</h3>
+            <h1>ATHULYA KRISHNA.V</h1>
+            <p>A junior web developer</p>
+            <button class="btn">Contact me</button>
+        </div>
+
+        <div class="intro-image">
+            <!-- Replace this with your actual photo -->
+            <img src="images/my.jpg" alt="Profile Photo" class="img-fluid">
+        </div>
+    </div> <br><br><br><br>
+
+
+    <div class="about-section" id="about">
+        <div class="about-image">
+            <img src="images/my.jpg" alt="About Photo" class="img-fluid">
+        </div>
+
+        <div class="about-text">
+            <h4>About me</h4>
+            <h2>Who Am I</h2>
+            <p>My name is Athulya Krishna.V, a junior web developer with a passion for creating engaging and
+                user-friendly
+                websites. I specialize in front-end development, utilizing HTML, CSS,to bring designs to
+                life. With a keen eye for detail and a commitment to continuous learning, I strive to deliver
+                high-quality
+                web solutions that meet client needs and exceed expectations.
+            </p>
+            <button class="btn">Download CV</button>
+        </div>
+    </div><br><br><br><br>
+
+    <!-- ===== RECENT WORK SECTION ===== -->
+    <div class="projects-section" id="project">
+        <h2>My Projects</h2>
+        <h4>Recent Work</h4>
+
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="project-card">
+                    <img src="images/portfolio.jpg" alt="">
+                    <div class="card-body">
+                        <h5>Portfolio Website</h5>
+                        <p>A responsive personal portfolio built with HTML, CSS to showcase skills and
+                            projects.</p>
+                        <a href="#">View Project →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="project-card">
+                    <img src="images/restuarant.png" alt="">
+                    <div class="card-body">
+                        <h5>Restaurant Page</h5>
+                        <p>A modern restaurant website design with smooth animations and clean layout built using
+                            Bootstrap.</p>
+                        <a href="#">View Project →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="project-card">
+                    <img src="images/coffee.jpg" alt="">
+                    <div class="card-body">
+                        <h5>Coffee shop</h5>
+                        <p>A modern coffee shop website showcasing the menu, ambience, and services with a clean,
+                            user-friendly design.</p>
+                        <a href="#">View Project →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact-section" id="contact">
+        <div class="container text-center">
+            <h2 class="mb-4" style="color: #ff3c3c;">Contact Me</h2>
+            <p class="mb-5">Let’s work together or just say hello. I’m always open to discussing new projects and ideas.
+            </p>
+
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn"
+                            style="background-color: #ff3c3c; color: white; border-radius: 30px; padding: 10px 25px;">Send
+                            Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="contact-info mt-5">
+                <p><strong>Email:</strong> athulyakrishna@example.com</p>
+                <p><strong>Phone:</strong> +91 98765 43210</p>
+                <p><strong>Location:</strong> Kerala, India</p>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
