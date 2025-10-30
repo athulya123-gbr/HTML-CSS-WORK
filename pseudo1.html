@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <title>pseudo</title>
+    </head>
+    
+        <style>
+            .note::before {
+                content:"classes and elements";/* add warning emoji before text */
+                color: red;
+                font-size:larger;
+            }
+            .note::after {
+                content:" end of note";/* add warning emoji before text */
+                color: blue;
+                font-size:larger;
+            }
+
+            .story::first-letter {
+                font-size: 1.5em;
+                color: green;
+                font-weight: bold;
+            }
+
+            .paragraph::first-line {
+                
+                color: green;
+                font-weight: bold;
+            }
+        </style>
+    <body>
+        <p class="note"> this is a note.</p>
+        <p class="story"> Once upon a time,there was a brave knight.</p>
+        <p class="paragraph">This is the first line of a paragraph and the rest continues on the next line .</p>
+    </body>
+</html>
+
